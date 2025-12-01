@@ -1,0 +1,1 @@
+rootProject.name = "CS-222-Grade-Calc"
